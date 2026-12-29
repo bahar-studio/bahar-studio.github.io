@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عن الاستديو — BAHAR STUDIO</title>
+<meta name="description" content="من هو بحر ستديو، أعمالنا، ووين تلقى ألعابنا.">
+<meta property="og:title" content="من نحن — BAHAR STUDIO">
+<meta property="og:description" content="استديو ألعاب مستقل من البحرين.">
+<meta property="og:image" content="https://bahar-studio.github.io/img/about/room.webp">
+<meta name="theme-color" content="#0a1222">
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>
+.hero{position:relative;margin-top:84px;aspect-ratio:2.1;display:flex;align-items:center}
+.room{position:absolute;inset:0;background:url(../img/about/room.webp) 0 62%/100% auto no-repeat;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.wave{position:absolute;left:0;bottom:-2.500vw;width:100%;height:15.300vw;background:url(../img/about/wave.svg) 0 0/100% 100%}
+.flow{display:none;position:absolute;inset:0;overflow:hidden;background:#031a4a66;-webkit-mask:url(../img/about/wave.svg) 0 0/100% 100%;mask:url(../img/about/wave.svg) 0 0/100% 100%}
+@media(prefers-reduced-motion:no-preference){.flow{display:block}}
+.say{position:relative;margin-top:-3vw}
+h1{margin:0;font-size:clamp(56px,7vw,132px);font-weight:800;line-height:1.200;text-shadow:0 0 34px #4fc4ff8c,0 2px 14px #0009}
+.say p{margin:.300em 0 0;font-size:clamp(17px,1.900vw,34px);line-height:1.600;color:#e8edf5;text-shadow:0 1px 8px #000}
+
+section{padding-block:44px}
+.three,.two{display:grid;gap:clamp(14px,2.100vw,34px)}
+.three{grid-template-columns:repeat(3,1fr)}
+.two{grid-template-columns:1fr 1fr;margin-top:28px}
+.box{background:#122036;border:1px solid #2c4d6e;border-radius:18px}
+.box svg,.box img{flex:none;width:64px;height:64px}
+.box svg{fill:none;stroke:var(--cyan);stroke-width:1.500;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 8px #38d9ff66)}
+h3{margin:0;font-weight:800;line-height:1.250}
+.box p,.game p{margin:4px 0 0;font-size:clamp(16px,1.500vw,22px);color:#d3dce9}
+.three .box{padding:30px 16px 28px;text-align:center}
+.three h3{margin-top:10px;font-size:clamp(22px,2vw,30px)}
+
+.game{--g:#4fae6c;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:clamp(180px,16.500vw,260px);margin-top:26px;padding:20px clamp(20px,2.600vw,42px);overflow:hidden;border:3px solid transparent;border-radius:24px;background:linear-gradient(var(--in),var(--in)) padding-box,var(--e,linear-gradient(var(--g),var(--g))) border-box;box-shadow:0 0 24px color-mix(in srgb,var(--g) 32%,transparent);transition:transform .250s,box-shadow .250s}
+.game:hover{transform:translateY(-4px);box-shadow:0 0 42px color-mix(in srgb,var(--g) 60%,transparent)}
+.game i{position:absolute;inset:0 auto 0 0;width:58%;background:var(--p) 50% var(--y)/cover;-webkit-mask:linear-gradient(90deg,#000 55%,transparent);mask:linear-gradient(90deg,#000 55%,transparent)}
+.game>:not(i){position:relative}
+.game h3{font-size:clamp(30px,3.200vw,50px);color:var(--n);text-shadow:0 0 18px var(--s)}
+.tag{margin-top:12px;padding:5px 16px 2px;font-size:16px;font-weight:700;border:1.500px solid var(--g);border-radius:30px;color:var(--t);background:var(--b)}
+.mah{--in:#07140e;--p:url(../links/mahjoora.webp);--y:42%;--n:#b9ffd0;--s:#3dff8a80;--t:#9dffc0;--b:#0f3d24}
+.neon{--g:#8a6bff;--e:linear-gradient(-90deg,#c44dcc,#8a6bff 50%,#4fc4ff);--in:#100c2c;--p:url(../links/neontag.webp);--y:22%;--n:#7deeff;--s:#38d9ffb3;--t:#a9f5ff;--b:#0d3a52}
+.neon .tag{border-color:var(--cyan)}
+.maf{--g:#b27a35;--in:#17100b;--p:url(../links/mafqooda.webp);--y:68%;--n:#ffd9a0;--s:#ff8a2b99;--t:#ffd28a;--b:#4a2f0e}
+
+.two .box{display:flex;align-items:flex-start;gap:26px;padding:34px clamp(18px,2.600vw,40px)}
+.two h3{font-size:clamp(24px,2.200vw,34px)}
+.two .btn{display:inline-flex;margin-top:20px;padding-inline:30px}
+
+#contact{display:flex;align-items:center;flex-wrap:wrap;gap:16px 20px;margin-top:30px;padding-block:32px;border-top:1px solid #4fa6c933}
+#contact h2{font-size:28px;color:#fff;text-shadow:none;margin-inline-end:10px}
+#contact .btn{gap:10px;padding-inline:24px}
+#contact .cyan{margin-inline-start:auto}
+#contact svg{width:20px;height:20px;fill:currentColor;margin-top:-4px}
+
+@media(max-width:760px){
+  .hero{display:block;margin-top:66px;aspect-ratio:auto;padding-top:82vw;text-align:center}
+  .room{bottom:auto;height:84vw;background-size:auto 100%;background-position:0 0}
+  .wave{top:62vw;bottom:auto;height:24vw;width:160%}
+  .say{margin:0}
+  h1{font-size:clamp(52px,17vw,84px)}
+  .say p{font-size:clamp(15px,4.600vw,22px)}
+  section{padding-block:26px}
+  .three{margin-top:22px}
+  .three,.two{grid-template-columns:1fr}
+  .three .box{display:grid;grid-template-columns:52px 1fr;column-gap:18px;align-items:center;padding:18px 20px;text-align:right}
+  .three svg{width:52px;height:52px;grid-row:1/3}.three h3{margin:0}.three p{margin:0}
+  .game{justify-content:flex-end;min-height:0;margin-top:18px;padding:47vw 20px 20px;border-width:2px;border-radius:18px}
+  .game i{inset:0 0 auto;width:100%;height:56vw;background-position:50% 50%;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
+  .game h3{font-size:36px}
+  .two .box{gap:18px;padding:24px 20px}
+  footer .soc,footer .mail,footer .mail+br{display:none}
+  #contact{margin-top:14px;gap:12px}
+  #contact h2{width:100%;margin:0 0 4px}
+  #contact .btn{flex:1;padding-inline:8px;font-size:16px}
+  #contact .cyan{flex:none;width:100%;margin:0;font-size:19px}
+}
+</style>
+</head>
+<body>
+<nav class="pad">
+  <a href="../" aria-label="BAHAR STUDIO"><img class="mini" src="../links/logo.webp" width="520" height="437" alt="BAHAR STUDIO"></a>
+  <a href="../">الرئيسية</a>
+  <a href="../#games">ألعابنا</a>
+  <a class="on" href="./">عن الاستديو</a>
+  <a href="#contact">تواصل</a>
+</nav>
+
+<header class="hero pad">
+  <div class="room"></div>
+  <div class="wave"><div class="flow"><i></i></div></div>
+  <div class="say">
+    <h1>من نحن</h1>
+    <p>استديو ألعاب مستقل من البحرين.<br>نسوي ألعاب تشبهنا، بلهجتنا وأماكننا.</p>
+  </div>
+</header>
+
+<main>
+<section class="pad three">
+  <div class="box"><svg viewBox="0 0 24 24"><path d="M12 6.5C10 4.8 6.5 4.3 2.5 4.6v13.6c4-.3 7.500.2 9.500 1.900 2-1.700 5.500-2.200 9.500-1.900V4.600C17.500 4.300 14 4.800 12 6.500zm0 0v13.600"/></svg><h3>قصصنا</h3><p>خراريف وحكايات كبرنا عليها</p></div>
+  <div class="box"><svg viewBox="0 0 24 24"><path d="M12 3.500a8.500 8.500 0 1 1-3.900 16L3.500 20.700l1.200-4.400A8.500 8.500 0 0 1 12 3.500z"/></svg><h3>لهجتنا</h3><p>حوارات بالخليجي وترجمة إنجليزية</p></div>
+  <div class="box"><svg viewBox="0 0 24 24"><path d="M7 6.500h10c2.300 0 3.500 1.400 4 3.700l1 5.300c.4 2.600-2.600 3.700-4.200 1.700L16 15H8l-1.800 2.200C4.600 19.200 1.600 18.100 2 15.500l1-5.300c.5-2.300 1.700-3.700 4-3.700zM8 8.900v3.400M6.300 10.600h3.400M15.400 9.600h.01M17.400 11.500h.01"/></svg><h3>ألعابنا</h3><p>رعب وغموض وأكشن</p></div>
+</section>
+
+<section class="pad">
+  <h2>أعمالنا</h2>
+  <!-- each card opens the game on the home page until it has its own page -->
+  <a class="game mah" href="../#mahjoora"><i></i><h3>مهجورة</h3><p>لعبة رعب، 6 فصول و3 نهايات</p><span class="tag">متوفرة الآن</span></a>
+  <a class="game neon" href="../#neontag"><i></i><h3 dir="ltr">NEON TAG</h3><p>ليزر تاق أونلاين مع ربعك</p><span class="tag">متوفرة الآن</span></a>
+  <a class="game maf" href="../#mafqooda"><i></i><h3>مفقودة</h3><p>لعبة تحقيق، قضية خطف سنة 1997</p><span class="tag">قريباً</span></a>
+</section>
+
+<section class="pad">
+  <h2>وين تلقى ألعابنا</h2>
+  <div class="two">
+    <div class="box"><svg viewBox="0 0 24 24"><path d="M4.500 3.300v17.400c0 .8.800 1.200 1.500.8l14-8.600c.7-.4.7-1.400 0-1.800L6 2.500c-.700-.4-1.500 0-1.500.8zM5 3l11 11.600M5 21 16 9.400"/></svg><div><h3>Google Play</h3><p>ألعابنا للأندرويد</p><a class="btn cyan" href="https://play.google.com/store/apps/dev?id=5523977186328143521">افتح المتجر</a></div></div>
+    <div class="box"><svg viewBox="0 0 24 24"><rect x="2.500" y="3.500" width="19" height="13" rx="1.800"/><path d="M12 16.500v4M8 20.500h8"/></svg><div><h3>itch.io</h3><p>ألعابنا للكمبيوتر</p><a class="btn line" href="https://bahargamestudio.itch.io">افتح المتجر</a></div></div>
+  </div>
+</section>
+
+<div class="pad" id="contact">
+  <h2>تابعنا</h2>
+  <a class="btn line" href="https://www.instagram.com/bahargames0/"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r=".8" fill="currentColor"/></svg>Instagram</a>
+  <a class="btn line" href="https://x.com/bahargamestudio"><svg viewBox="0 0 24 24"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.5h2L6.5 3.2H4.3z"/></svg>X</a>
+  <a class="btn line" href="https://www.youtube.com/@bahargamestudio"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg>YouTube</a>
+  <a class="btn cyan" href="mailto:aliooali683@gmail.com">راسلنا بالإيميل</a>
+</div>
+</main>
+
+<footer class="pad">
+  <img class="mini" src="../links/logo.webp" width="520" height="437" alt="BAHAR STUDIO">
+  <div class="mid">
+    بحر ستديو، من البحرين<br>
+    <a class="mail" href="mailto:aliooali683@gmail.com">راسلنا بالإيميل</a><br>
+    <a href="../mahjoora/privacy.html">خصوصية مهجورة</a> <small>|</small> <a href="../neontag/privacy.html">خصوصية Neon Tag</a>
+  </div>
+  <div class="soc">
+    <a href="https://www.youtube.com/@bahargamestudio" aria-label="يوتيوب"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg></a>
+    <a href="https://x.com/bahargamestudio" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.5h2L6.5 3.2H4.3z"/></svg></a>
+    <a href="https://www.instagram.com/bahargames0/" aria-label="إنستغرام"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r=".8" fill="currentColor"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>
