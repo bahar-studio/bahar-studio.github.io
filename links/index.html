@@ -4,74 +4,118 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BAHAR STUDIO — روابط</title>
-<meta name="description" content="حمّل مهجورة من Google Play، وتعرّف على ألعاب بحر ستديو.">
-<meta property="og:title" content="مهجورة — متوفرة الآن على Google Play">
+<meta name="description" content="ألعاب بحر ستديو: مهجورة، Neon Tag، ومفقودة قريباً.">
+<meta name="theme-color" content="#0a1221">
+<meta property="og:title" content="BAHAR STUDIO — ألعاب من البحرين، مستوحاة من قصصنا">
 <meta property="og:image" content="https://bahar-studio.github.io/img/mahjoora_key.jpg">
 <link rel="icon" href="../img/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#05060c;--line:#232a45;--txt:#ece7dc;--dim:#a3a9bb;--red:#d81f1f;--gold:#c9a35b}
+:root{--c:clamp(84px,27vw,124px);--cyan:#4fe6ff;--ink:#0a1222}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--bg);color:var(--txt);font-family:Tajawal,system-ui,sans-serif;display:flex;justify-content:center}
-.bg{position:fixed;inset:0;background:url(../img/mahjoora_1.jpg) center/cover;opacity:.22;filter:blur(2px) saturate(.9)}
-.bg:after{content:"";position:absolute;inset:0;background:linear-gradient(#05060ccc,#05060c 85%)}
-main{position:relative;width:min(460px,100% - 32px);padding:44px 0 36px;text-align:center}
-.logo{width:120px;height:auto;border-radius:16px;margin:0 auto 14px;display:block;box-shadow:0 0 30px #38e1ff33}
-h1{font-size:15px;letter-spacing:6px;color:var(--gold);margin:0 0 4px;font-weight:800;direction:ltr}
-.tag{color:var(--dim);font-size:15px;margin:0 0 30px}
+body{margin:0;min-height:100vh;position:relative;overflow-x:hidden;background:var(--ink);color:#fff;font-family:Tajawal,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+/* --c is the middle of the logo; the picture is moved so its neon wave passes behind it */
+.bg{position:absolute;z-index:-1;left:0;width:100%;aspect-ratio:9/16;top:calc(var(--c) - 30vw);background:url(bg_phone.webp) top/100% auto no-repeat;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
+/* light running inside the neon line: wave_*.webp is the shape of the line, only the light behind it moves */
+.flow{display:none;position:absolute;left:0;width:100%;top:10.467%;height:10.772%;overflow:hidden;background:#031a4a80;-webkit-mask:url(wave_phone.webp) 0 0/100% 100% no-repeat;mask:url(wave_phone.webp) 0 0/100% 100% no-repeat}
+.flow i{position:absolute;top:0;bottom:0;left:0;width:200%;background:linear-gradient(90deg,#22c8ff00 0,#22c8ff40 30%,#4fe6ffb3 58%,#b8f8ff 74%,#fff 81%,#b8f8ffcc 87%,#4fe6ff4d 94%,#22c8ff00) 0 0/25% 100% repeat-x;animation:flow 4.5s linear infinite;will-change:transform}
+@keyframes flow{from{transform:translateX(-50%)}to{transform:none}}
+@media(prefers-reduced-motion:no-preference){.flow{display:block}}
+main{display:flow-root;width:min(440px,100% - 40px);margin:auto;padding-bottom:36px;text-align:center}
+.logo{--w:clamp(112px,33vw,150px);display:block;width:var(--w);height:auto;margin:calc(var(--c) - var(--w)*.42) auto 0;border-radius:9.5%;box-shadow:0 0 16px #3f7dff99,0 0 46px #2b5bff55}
+h1{margin:18px 0 22px;font-size:17px;font-weight:500;color:#e3eaf5}
 
-.feature{display:block;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:16px;background:#0c0f1c;text-decoration:none;color:inherit}
-.feature img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
-.feature .cap{padding:12px 16px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
-.feature b{font-size:20px}
-.feature span{font-size:13px;color:#6dffa6;border:1px solid #1d6b40;background:#0f3d24;border-radius:20px;padding:2px 10px;white-space:nowrap}
+.card{--g:#3fae6c;position:relative;display:flex;flex-direction:column;justify-content:flex-end;margin-bottom:16px;padding:14px;overflow:hidden;text-align:right;border:1.5px solid var(--g);border-radius:16px;background:#070b14;box-shadow:0 0 16px color-mix(in srgb,var(--g) 40%,transparent)}
+.card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,var(--fade,#040a08e6) 88%)}
+.card>:not(img){position:relative;z-index:1}
+.card .tag{position:absolute;top:12px;right:12px;padding:4px 12px 2px;font-size:13px;font-weight:700;line-height:1.5;border:1px solid var(--g);border-radius:20px;color:var(--t);background:var(--b)}
+h2{margin:0;font-size:29px;font-weight:800;line-height:1.15;text-shadow:0 0 14px var(--s),0 1px 3px #000}
+.card p{margin:3px 0 0;font-size:15.5px;line-height:1.35;color:#e6e9f0;text-shadow:0 1px 4px #000}
 
-a.btn{display:flex;align-items:center;gap:14px;padding:16px 18px;margin-bottom:12px;border-radius:14px;border:1px solid var(--line);background:#0c0f1ccc;color:var(--txt);text-decoration:none;font-size:18px;font-weight:500;transition:.15s}
-a.btn:hover{border-color:var(--gold);transform:translateY(-1px)}
-a.btn.main{background:var(--red);border-color:var(--red);color:#fff;font-weight:800}
-a.btn.main:hover{background:#ee2a2a}
-a.btn svg{width:24px;height:24px;flex:none}
-a.btn .go{margin-right:auto;opacity:.6}
-footer{margin-top:26px;color:#6b7186;font-size:13px;letter-spacing:1px}
+.mah{aspect-ratio:1.42;--g:#4fc47e;--t:#9dffc0;--b:#0f3d24d9;--s:#ff2b2bcc}
+.mah>img{inset:-8% 0 auto auto;width:150%;height:auto}
+.mah:after{background:linear-gradient(transparent 45%,#040a08e6 84%)}
+.neon{aspect-ratio:2.3;--g:#8a6bff;--t:#a9f5ff;--b:#0d3a52d9;--s:#38d9ffaa;--fade:#0d0a2ae0;border-color:transparent;background:linear-gradient(#0d0a2a,#0d0a2a) padding-box,linear-gradient(160deg,var(--cyan),#c44dff) border-box}
+.neon>img{object-position:0 14%}
+.neon .tag{border-color:var(--cyan)}
+.maf{aspect-ratio:2.75;--g:#c98a3c;--t:#ffd28a;--b:#4a2f0ed9;--s:#ff5a2baa;}
+.maf>img{inset:-38% 0 auto auto;width:122%;height:auto}
+.maf:after{background:linear-gradient(transparent 45%,#0d0705c0),linear-gradient(270deg,#0d0705b0,transparent 55%)}
+
+.row{display:flex;gap:10px;margin-top:12px}
+.btn{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:4px 8px 0;font-size:16px;font-weight:700;border-radius:10px;border:1.5px solid transparent;white-space:nowrap;transition:filter .15s,transform .15s}
+.btn:hover{filter:brightness(1.15);transform:translateY(-1px)}
+.btn:active{transform:scale(.98)}
+.red{background:#de2228;box-shadow:0 0 14px #ff2b2b66}
+.line{background:#0a1410b3;border-color:#ffffff4d}
+.cyan{background:var(--cyan);color:#06222c;box-shadow:0 0 16px #38d9ff80}
+.split{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.split .btn{flex:0 0 43%;min-height:42px}
+.site{background:#0f2a3a99;border-color:#3fb6cc;min-height:50px;font-size:17px}
+.site svg{width:20px;margin-top:-4px}
+.soc{display:flex;justify-content:center;gap:16px;margin-top:22px}
+.soc a{display:grid;place-items:center;width:46px;height:46px;border:1.5px solid #3fb6cc;border-radius:50%;color:#8ff0ff;background:#0f2a3a99;transition:.15s}
+.soc a:hover{color:#fff;box-shadow:0 0 14px #38d9ff80}
+.soc svg{width:21px;height:21px;fill:currentColor}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:379px){.split .btn,.row .btn{font-size:14.5px}
+  .split .btn{font-size:13.5px;padding-inline:4px}h2{font-size:25px}.card p{font-size:14px}}
+@media(min-width:700px){
+  :root{--c:140px}
+  .logo{--w:190px}
+  h1{font-size:19px;color:#fff;text-shadow:0 0 4px #000,0 0 12px #000,0 0 20px #000}
+  .bg{aspect-ratio:16/9;top:calc(var(--c) - 18.9vw);background-image:url(bg_wide.webp)}
+  .flow{top:14.167%;height:33.333%;-webkit-mask-image:url(wave_wide.webp);mask-image:url(wave_wide.webp)}
+  .flow i{animation-duration:6.5s}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="bg"></div>
+<div class="bg"><div class="flow"><i></i></div></div>
 <main>
-  <img class="logo" src="../img/bahar_logo.jpg" alt="BAHAR STUDIO">
-  <h1>BAHAR STUDIO</h1>
-  <p class="tag">ألعاب من البحرين، مستوحاة من قصصنا</p>
+  <img class="logo" src="logo.webp" width="520" height="437" alt="BAHAR STUDIO">
+  <h1>ألعاب من البحرين، مستوحاة من قصصنا</h1>
 
-  <a class="feature" href="https://play.google.com/store/apps/details?id=com.bahrgames.mahjoora">
-    <img src="../img/mahjoora_key.jpg" alt="مهجورة">
-    <div class="cap"><b>مهجورة</b><span>متوفرة الآن</span></div>
-  </a>
+  <section class="card mah">
+    <img src="mahjoora.webp" alt="">
+    <span class="tag">متوفرة الآن</span>
+    <h2>مهجورة</h2>
+    <p>رعب من قصص الجن</p>
+    <div class="row">
+      <a class="btn red" href="https://play.google.com/store/apps/details?id=com.bahrgames.mahjoora">حمّلها للأندرويد</a>
+      <a class="btn line" href="https://bahargamestudio.itch.io/mahjoora">حمّلها للكمبيوتر</a>
+    </div>
+  </section>
 
-  <a class="btn main" href="https://play.google.com/store/apps/details?id=com.bahrgames.mahjoora">
-    <svg viewBox="0 0 40 44"><path d="M2 1.5 23 22 2 42.5c-.7-.4-1-1.2-1-2.1V3.6c0-.9.3-1.7 1-2.1z" fill="#fff"/><path d="m30 15.2-7 6.8 7 6.8 8-4.5c2.2-1.3 2.2-3.4 0-4.6z" fill="#fff" opacity=".8"/><path d="M23 22 2 42.5c.8.4 1.8.3 2.8-.3L30 28.8z" fill="#fff" opacity=".65"/><path d="M2 1.5c.8-.4 1.8-.3 2.8.3L30 15.2 23 22z" fill="#fff" opacity=".9"/></svg>
-    حمّل مهجورة من Google Play
-    <span class="go">‹</span>
-  </a>
+  <section class="card neon">
+    <img src="neontag.webp" alt="">
+    <span class="tag">متوفرة الآن</span>
+    <div class="split">
+      <div><h2 dir="ltr">NEON TAG</h2><p>ليزر تاق أونلاين مع ربعك</p></div>
+      <a class="btn cyan" href="https://bahargamestudio.itch.io/neon-tag">حمّلها للكمبيوتر</a>
+    </div>
+  </section>
 
-  <a class="btn" href="https://bahargamestudio.itch.io/mahjoora">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-    العبها على الكمبيوتر (itch.io)
-    <span class="go">‹</span>
-  </a>
+  <section class="card maf">
+    <img src="mafqooda.webp" alt="">
+    <span class="tag">قريباً</span>
+    <h2>مفقودة</h2>
+    <p>قضية خطف سنة 1997</p>
+  </section>
 
-  <a class="btn" href="../#mahjoora">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M7 10v4M5 12h4"/><circle cx="16" cy="11" r="1" fill="currentColor"/><circle cx="18" cy="13" r="1" fill="currentColor"/></svg>
-    صفحة اللعبة: القصة والصور
-    <span class="go">‹</span>
-  </a>
-
-  <a class="btn" href="../">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
+  <a class="btn site" href="../">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#8ff0ff" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.6 3.4 3.6 14.6 0 18M12 3c-3.6 3.4-3.6 14.6 0 18"/></svg>
     موقع بحر ستديو
-    <span class="go">‹</span>
   </a>
 
-  <footer>© ٢٠٢٦ BAHAR STUDIO</footer>
+  <nav class="soc" aria-label="حساباتنا">
+    <a href="https://www.youtube.com/@bahargamestudio" aria-label="يوتيوب"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg></a>
+    <a href="https://x.com/bahargamestudio" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.5h2L6.5 3.2H4.3z"/></svg></a>
+    <a href="https://www.instagram.com/bahargames0/" aria-label="إنستغرام"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r=".8" fill="currentColor"/></svg></a>
+  </nav>
 </main>
 </body>
 </html>
